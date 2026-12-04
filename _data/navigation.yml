@@ -8,14 +8,13 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
+  - title: "Education"
   - title: "Research"
-    url: /research/
+  - title: "Wrok Experince"
+  - title: "Skill"
   - title: "Publications"
-    url: /publications/
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
+  - title: "References"
+  - title: "Co-curricular Activities"
   - title: "CV"
     url: /cv/
  
