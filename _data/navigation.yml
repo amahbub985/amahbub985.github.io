@@ -9,12 +9,19 @@
 
 main:
   - title: "Education"
+  url: /education/
   - title: "Research"
+  url: /research/
   - title: "Wrok Experince"
+  url: /eork experience/
   - title: "Skill"
+  url: /skill/
   - title: "Publications"
+  url: /publications/
   - title: "References"
+  url: /reference/
   - title: "Co-curricular Activities"
+  url: /co-curricular activities/
   - title: "CV"
     url: /cv/
  
