@@ -9,7 +9,6 @@ redirect_from:
 
 Hello, I'm Mahbub. I am an MSc student in Agricultural Biotechnology at Akdeniz University (Antalya, Türkiye) and a Türkiye Bursları scholar. I use molecular markers, next-generation sequencing and bioinformatics to speed up crop breeding, with a current focus on tomato (*Solanum lycopersicum* L.). I am interested in plant breeding and genomics research, and I'm looking for PhD and research opportunities in these areas.
 
-[Download CV](/files/Mahbub_Alam_CV.pdf) | [Publications](/publications/) | [ORCID](https://orcid.org/0000-0001-8144-4380)
 
 ## Research Interests
 
