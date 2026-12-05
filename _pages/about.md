@@ -33,11 +33,7 @@ DNA extraction, PCR, RT-qPCR, gel electrophoresis, ddRADseq library preparation,
 - **BSc, Agriculture**, EXIM Bank Agricultural University Bangladesh (2019 – 2023), CGPA 3.78/4.00
 
 ## Language
-* **Bengali** 
-* **English** 
-* **Turkish** 
-* **Hindi**
-* **Urdu** 
+**Bengali, English, Turkish, Hindi, Urdu** 
 
 ## News
 
