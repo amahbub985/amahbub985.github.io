@@ -6,16 +6,16 @@ author_profile: true
 
 **MSc student in Agricultural Biotechnology, Akdeniz University, Antalya, Türkiye**
 
-Email: [amahbub985@gmail.com](mailto:amahbub985@gmail.com)
+Email: [amahbub985@gmail.com](mailto:amahbub985@gmail.com)  
 [ORCID](https://orcid.org/0000-0001-8144-4380)
 
 ## Education
 
-**MSc in Agricultural Biotechnology** . CGPA: 4.00 / 4.00
-Akdeniz University 
+**MSc in Agricultural Biotechnology** . CGPA: 4.00 / 4.00  
+Akdeniz University  
 Türkiye Bursları (YTB) Scholar.
 
-**BSc in Agriculture**. CGPA: 3.78 / 4.00.
+**BSc in Agriculture**. CGPA: 3.78 / 4.00  
 EXIM Bank Agricultural University Bangladesh,
 
 ## Research
@@ -28,9 +28,11 @@ EXIM Bank Agricultural University Bangladesh,
 
 ## Work Experience
 
-**Research Assistant (Cherry Tomato Breeding)**, Hajee Mohammad Danesh Science & Technology University (2024)
+**Research Assistant (Cherry Tomato Breeding)**  
+Hajee Mohammad Danesh Science & Technology University (2024)
 
-**Variety Trialing & Seed Development Coordinator**, Bondhu Beej Vandar, Rajshahi, Bangladesh
+**Variety Trialing & Seed Development Coordinator**  
+Bondhu Beej Vandar, Rajshahi, Bangladesh
 
 ## Technical Skills
 
