@@ -55,6 +55,11 @@
   .greedy-nav .visible-links li { display: block; }
   .greedy-nav a { margin: 0 0.6rem; padding: 0.35rem 0; }
 }
+/* Justify paragraph text on content pages */
+.page__content p {
+  text-align: justify;
+  hyphens: auto;
+}
 /* On phones, let the menu scroll away with the page so it does not cover the screen */
 @media (max-width: 924px) {
   .masthead { position: absolute; }
