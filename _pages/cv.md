@@ -6,12 +6,7 @@ author_profile: true
 redirect_from:
   - /resume
 ---
----
-layout: archive
-permalink: /cv/
-title: "CV"
-author_profile: true
----
+
 
 {% assign cv_sections = "education,research,work-experience,skills,publications,co-curricular-activities" | split: "," %}
 
