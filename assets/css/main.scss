@@ -36,3 +36,30 @@
     "layout/archive",
     "layout/sidebar"
 ;
+/* Always display navigation links instead of collapsing into the 3-line menu */
+.greedy-nav {
+  button.greedy-nav__toggle {
+    display: none !important;
+  }
+
+  .visible-links {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start;
+    gap: 0.25rem 0.65rem;
+  }
+
+  .visible-links li {
+    display: inline-block !important;
+  }
+
+  .visible-links a {
+    margin: 0 !important;
+    padding: 0.35rem 0.25rem !important;
+    font-size: 0.85rem;
+  }
+
+  .hidden-links {
+    display: none !important;
+  }
+}
