@@ -9,19 +9,25 @@
 
 main:
   - title: "Education"
-  url: /education/
+    url: /education/
+
   - title: "Research"
-  url: /research/
-  - title: "Wrok Experince"
-  url: /work experience/
-  - title: "Skill"
-  url: /skill/
+    url: /research/
+
+  - title: "Work Experience"
+    url: /work-experience/
+
+  - title: "Skills"
+    url: /skills/
+
   - title: "Publications"
-  url: /publications/
+    url: /publications/
+
   - title: "References"
-  url: /reference/
+    url: /references/
+
   - title: "Co-curricular Activities"
-  url: /co-curricular activities/
+    url: /co-curricular-activities/
+
   - title: "CV"
     url: /cv/
- 
