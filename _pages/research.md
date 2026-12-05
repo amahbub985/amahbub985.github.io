@@ -1,6 +1,5 @@
 ---
 permalink: /research/
-title: "Research Interests"
 author_profile: true
 ---
 
