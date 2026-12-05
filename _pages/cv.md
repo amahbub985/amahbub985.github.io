@@ -5,30 +5,30 @@ author_profile: true
 ---
 
 **MSc student in Agricultural Biotechnology, Akdeniz University, Antalya, Türkiye**
-Email: [amahbub985@gmail.com](mailto:amahbub985@gmail.com) | Web: [amahbub985.github.io](https://amahbub985.github.io) | [ORCID](https://orcid.org/0000-0001-8144-4380)
+
+Email: [amahbub985@gmail.com](mailto:amahbub985@gmail.com)
+[ORCID](https://orcid.org/0000-0001-8144-4380)
 
 ## Education
 
-**MSc in Agricultural Biotechnology**, Akdeniz University, Antalya, Türkiye | 2025 – 2027
-CGPA: 4.00 / 4.00 | Türkiye Bursları (YTB) Scholar
+**MSc in Agricultural Biotechnology** . CGPA: 4.00 / 4.00
+Akdeniz University 
+Türkiye Bursları (YTB) Scholar.
 
-**BSc in Agriculture**, EXIM Bank Agricultural University Bangladesh, Chapainawabganj, Bangladesh | 2019 – 2023
-CGPA: 3.78 / 4.00
+**BSc in Agriculture**. CGPA: 3.78 / 4.00.
+EXIM Bank Agricultural University Bangladesh,
 
 ## Research
 
-**MSc Thesis** (TÜBİTAK 1002 Project, TOVAG Group)
-Bioinformatic discovery and wet-lab validation of agarose gel-resolvable InDel markers in tomato (*Solanum lycopersicum*) using NGS/SRA resequencing accessions (BWA, Manta, MEGAHIT, MAFFT, Primer3) and gel electrophoresis.
+**MSc Thesis (TÜBİTAK 1002 Project, TOVAG Group):** Bioinformatic discovery and wet-lab validation of agarose gel-resolvable InDel markers in tomato (*Solanum lycopersicum*) using NGS/SRA resequencing accessions (BWA, Manta, MEGAHIT, MAFFT, Primer3) and gel electrophoresis.
 
-**Ongoing Breeding Project**
-Marker-assisted selection (MAS) and backcross breeding in tomato for resistance to viral (TSWV, TYLCV/TYSV) and soil-borne (nematode, *Fusarium*) diseases.
+**Ongoing Breeding Project:** Marker-assisted selection (MAS) and backcross breeding in tomato for resistance to viral (TSWV, TYLCV/TYSV) and soil-borne (nematode, *Fusarium*) diseases.
 
-**Applied Seed and Variety Trials**
-Small-batch vegetable and oilseed variety trials, seed priming and germination studies, and long-storage onion seed development.
+**Applied Seed and Variety Trials:** Small-batch vegetable and oilseed variety trials, seed priming and germination studies, and long-storage onion seed development.
 
 ## Work Experience
 
-**Research Assistant (Cherry Tomato Breeding)**, Hajee Mohammad Danesh Science & Technology University | 2024
+**Research Assistant (Cherry Tomato Breeding)**, Hajee Mohammad Danesh Science & Technology University (2024)
 
 **Variety Trialing & Seed Development Coordinator**, Bondhu Beej Vandar, Rajshahi, Bangladesh
 
@@ -43,7 +43,7 @@ Small-batch vegetable and oilseed variety trials, seed priming and germination s
 
 ## Languages
 
-Bengali (native) · English (C1) · Turkish (C1) · Hindi (fluent) · Urdu (fluent)
+Bengali · English · Turkish · Hindi · Urdu 
 
 ## Publications
 
@@ -55,9 +55,9 @@ Bengali (native) · English (C1) · Turkish (C1) · Hindi (fluent) · Urdu (flue
 
 ## Co-curricular Activities
 
-- **Virtual Participation Assistant**, UNFCCC COP31 Digital Platform Team, Antalya, Türkiye | November 2026
-- **Participant**, YOUTH TECH BEGIN Entrepreneurship Program, Medeniyet Teknopark & Türkiye Bursları (YTB) | 2025
-- **Founder and Leader**, “Make A Smile” | 2019 – Ongoing. Supports 200+ orphan children and raised funds for COVID-19 relief.
-- **Member**, Blood Donation Club, EXIM Bank Agricultural University Bangladesh | 2019 – Ongoing
-- **Organizer**, EBAUB Premier League Cricket | February 3, 2023
-- **Former Member**, Debate Club, EXIM Bank Agricultural University Bangladesh | 2019 – 2023
+- **Virtual Participation Assistant**, UNFCCC COP31 Digital Platform Team, Antalya, Türkiye (November 2026)
+- **Participant**, YOUTH TECH BEGIN Entrepreneurship Program, Medeniyet Teknopark & Türkiye Bursları (YTB) (2025)
+- **Founder and Leader**, “Make A Smile” (2019 – Ongoing). Supports 200+ orphan children and raised funds for COVID-19 relief.
+- **Member**, Blood Donation Club, EXIM Bank Agricultural University Bangladesh (2019 – Ongoing)
+- **Organizer**, EBAUB Premier League Cricket (February 3, 2023)
+- **Former Member**, Debate Club, EXIM Bank Agricultural University Bangladesh (2019 – 2023)
