@@ -31,6 +31,13 @@ DNA extraction, PCR, RT-qPCR, gel electrophoresis, ddRADseq library preparation,
 
 - **MSc, Agricultural Biotechnology**, Akdeniz University (2025 – 2027), CGPA 4.00/4.00
 - **BSc, Agriculture**, EXIM Bank Agricultural University Bangladesh (2019 – 2023), CGPA 3.78/4.00
+- 
+## Language
+* **Bengali:** 
+* **English:** 
+* **Turkish:** 
+* **Hindi:**
+* **Urdu:** 
 
 ## News
 
