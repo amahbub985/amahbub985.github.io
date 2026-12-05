@@ -6,12 +6,7 @@ author_profile: true
 redirect_from:
   - /resume
 ---
----
-layout: archive
-permalink: /cv/
-title: "CV"
-author_profile: true
----
+
 
 **Md. Mahbub Alam**  
 MSc Student in Agricultural Biotechnology, Akdeniz University — Antalya, Türkiye  
