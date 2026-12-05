@@ -1,6 +1,6 @@
 ---
-permalink: /publication/
-title: "Publication"
+permalink: /publications/
+title: "Publications"
 author_profile: true
 ---
 <style>
